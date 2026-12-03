@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T01:34:53Z",
+  "updated_at": "2026-12-03T01:46:39Z",
   "district": "인천 연수구갑",
   "election_date": "2026-06-03",
   "candidates": [
@@ -70,19 +70,19 @@
     }
   ],
   "sentiment": {
-    "positive": 23,
+    "positive": 25,
     "negative": 2,
-    "neutral": 55,
-    "positive_pct": 28.7,
+    "neutral": 53,
+    "positive_pct": 31.2,
     "negative_pct": 2.5,
-    "neutral_pct": 68.8
+    "neutral_pct": 66.2
   },
   "articles": [
     {
-      "title": "중앙정치 숨 고른 송영길, 연수갑 현안 전면에…‘지역구 챙기기’ 시동",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE83dGV0akJqaFNmTWhTV05uZDB2a1IzWnJPMkJjY3NtSEZpWHVtYy1mWUptVk5fUERiVDYwTkNxVVg2R1RqdmV4S215aHVNSGIxVWdieTZoaVUwLThhT2dxUnVGLWFHb19LVEtVZG1pWQ?oc=5",
-      "pubDate": "Tue, 17 Nov 2026 08:00:00 GMT",
-      "source": "기호일보",
+      "title": "이재호 인천 연수구청장, 송영길 의원에 공개 사과 요구…송도 테마파크 개발 갈등 확산",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54aUtVT1dJNTIyRFh0aG1LMUdwQjZQWmRCY2FpaWllb0Q4X0RZWEZDbS1YQjZSZ08zTHhsTUFpNzNCUkdHOHhaRVc2SGM0Z20xS3JvVzc2ZXZBQmc?oc=5",
+      "pubDate": "Thu, 26 Nov 2026 20:22:13 GMT",
+      "source": "에너지경제신문",
       "query": "송영길 연수갑"
     },
     {
@@ -93,20 +93,6 @@
       "query": "송영길 연수갑"
     },
     {
-      "title": "부영 송도테마파크 활용 두고 갈등 격화··· 이재호 “송영길, 노골적 막말”",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LVG5maFhKMUFWUGpMSXJqT0tJa0ROM0RKVV8tWFprWExhZERwY21mYjN6c1JLRE1DU0FBeXZUdnRqRlJzRWFqd2hqMjBhOFlJTE80VFQzbk41SFBwMjJoTFc1M0w5WmZhOV96cE9Vams?oc=5",
-      "pubDate": "Thu, 26 Nov 2026 02:15:12 GMT",
-      "source": "인천투데이",
-      "query": "송영길 연수갑"
-    },
-    {
-      "title": "이재호 연수구청장, 송영길 의원 사과 촉구...“부영 부지 토양정화 먼저”",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12ckxnU3pKTEtRYmc2TEsyUTI0dmsyMlBjNC1pTjZ4OWdheVZOZTVpX1NQeWp0T0RPQkRIdDZLVGNkRGItR0tXQkVPdzhaejcyMXNBa25SVWgtRjNIS0E4VUFpWVhvUlc0SGhV?oc=5",
-      "pubDate": "Thu, 26 Nov 2026 05:17:44 GMT",
-      "source": "미디어인천신문",
-      "query": "송영길 연수갑"
-    },
-    {
       "title": "이재호-송영길 송도테마파크 땅 개발 공방",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KNE80dEoyZFpBeGVFVDM0cnpyUzRDTW9oZExXdDI3d0tsYUFJMFU5LVVQa2ZSdEpBaEZ5MFhuaWc5WkZGaUt1VWVUWkdCejQxZldmS0dEUXVEUlRqVnFqczZPS1BDc1huUmNONktoTQ?oc=5",
       "pubDate": "Thu, 26 Nov 2026 10:04:41 GMT",
@@ -114,10 +100,31 @@
       "query": "송영길 연수갑"
     },
     {
+      "title": "부영 송도테마파크 활용 두고 갈등 격화··· 이재호 “송영길, 노골적 막말”",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LVG5maFhKMUFWUGpMSXJqT0tJa0ROM0RKVV8tWFprWExhZERwY21mYjN6c1JLRE1DU0FBeXZUdnRqRlJzRWFqd2hqMjBhOFlJTE80VFQzbk41SFBwMjJoTFc1M0w5WmZhOV96cE9Vams?oc=5",
+      "pubDate": "Thu, 26 Nov 2026 02:15:12 GMT",
+      "source": "인천투데이",
+      "query": "송영길 연수갑"
+    },
+    {
+      "title": "송영길 \"바보같은\"VS이재호 \"구민 모독\", 부영 땅 놓고 비난 공방",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNWU5QWxKRkc2a3NENTYwNm9VRHB2T1BfamYtOXNaa3Q4RGNvSmE5Tk1DbEZnS2hqSmFRVEFQbmQ3WnhhS3ZFZjRvWmdnVEtWUnB3OWFqTDIzWDI0Q242ei1udjl0cDI1aGl4UUJtWkZMTEdUOU1tUmZHNTVoOFdqRQ?oc=5",
+      "pubDate": "Fri, 27 Nov 2026 05:25:06 GMT",
+      "source": "이데일리",
+      "query": "송영길 연수갑"
+    },
+    {
       "title": "송영길 “송도유원지 일대 임대주택 조성을”",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBiQkFJV09MSi1sV0xnNXRVU2lOUkxvaS1tYjNhNGVPZFVkY1d1eURBdVIxc3lMZG92WGZHdUJNVjBEaUNXNXZwel9IaU85emJta0dkUkdUb2dBZFZTTmNLcXV0N2VuOUQtNFltSlBVRm0?oc=5",
       "pubDate": "Mon, 31 Aug 2026 07:00:00 GMT",
       "source": "인천일보",
+      "query": "송영길 연수갑"
+    },
+    {
+      "title": "중앙정치 숨 고른 송영길, 연수갑 현안 전면에…‘지역구 챙기기’ 시동",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE83dGV0akJqaFNmTWhTV05uZDB2a1IzWnJPMkJjY3NtSEZpWHVtYy1mWUptVk5fUERiVDYwTkNxVVg2R1RqdmV4S215aHVNSGIxVWdieTZoaVUwLThhT2dxUnVGLWFHb19LVEtVZG1pWQ?oc=5",
+      "pubDate": "Mon, 31 Aug 2026 07:00:00 GMT",
+      "source": "기호일보",
       "query": "송영길 연수갑"
     },
     {
@@ -184,13 +191,6 @@
       "query": "송영길 연수갑"
     },
     {
-      "title": "송영길· 김병주 등 여당내 ‘호르무즈 파병 반대’ 목소리 분출",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9iVDB3cXNFdVdIUXVlUjYtYVJRZWx4cGFSLUhEbkhHM1ZQOEhBb25EU3J1SGlMV1hpZF85WVBIX1hMbUhxLXVsRUJrOTRJSzloOERXeGRqNEsxbER6eE5qaVVNd1lITVBUYkFoREt6Yw?oc=5",
-      "pubDate": "Wed, 09 Sep 2026 07:00:00 GMT",
-      "source": "기호일보",
-      "query": "송영길 연수갑"
-    },
-    {
       "title": "인천 서해5도 해병대, 물 부족에 생활관은 낡아…송영길 “장병 생활여건 개선 촉구”",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxYlluVXpEWXFweVFCVTFGYzFhVjF0Q3VSdU9WbFRaUlAyVk4zM0NPZjFHaGdwZjB5UXlJZFlPSUYySG1INEZhRUltc0JhLWN6TGtuTC11eFIyTlk?oc=5",
       "pubDate": "Tue, 20 Oct 2026 07:00:00 GMT",
@@ -209,6 +209,27 @@
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxM2IxRHlDVVJXTHNXWjQ0ZThGY3JsN0x3TmJ0cFNma2R0UTVkb3Q0SjdoOTFpaGdKUTAwd1ZtYWd5U1U2a05kdEE4Wi1zMkZCRElJanhZekNGUlphVmM4aHpDWjNpRUFXd1ZTT2tMbGk?oc=5",
       "pubDate": "Thu, 09 Jul 2026 07:00:00 GMT",
       "source": "인천일보",
+      "query": "송영길 연수갑"
+    },
+    {
+      "title": "6.3 지선·보궐서 나타난 인천 연수갑 한지붕 두 민심",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50Xy05LThNTFlKaVBIYThFUUdyRFpQbXFUZ3dvNGlEY21NTU1KMGp3VkRfZVhYcXpMdG9YOUpyMEJnc2YtOVg0TWZveDZUc25sWklxTXFxemIzalRhRUQ0T1ZHNFFsMEw0OFZZNC1wVS0?oc=5",
+      "pubDate": "Wed, 10 Jun 2026 07:00:00 GMT",
+      "source": "인천투데이",
+      "query": "송영길 연수갑"
+    },
+    {
+      "title": "송영길· 김병주 등 여당내 ‘호르무즈 파병 반대’ 목소리 분출",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9iVDB3cXNFdVdIUXVlUjYtYVJRZWx4cGFSLUhEbkhHM1ZQOEhBb25EU3J1SGlMV1hpZF85WVBIX1hMbUhxLXVsRUJrOTRJSzloOERXeGRqNEsxbER6eE5qaVVNd1lITVBUYkFoREt6Yw?oc=5",
+      "pubDate": "Wed, 09 Sep 2026 07:00:00 GMT",
+      "source": "기호일보",
+      "query": "송영길 연수갑"
+    },
+    {
+      "title": "송영길 인천 연수갑 국회의원 당선자 [재보선 당선 소감]",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52UXhQclB2LWNDMThXRzFLZkVkdW5Gam9hTjFhMFNIaldkYXRJNFRNNGZVZ1VmN2pWU21IYmpNY3VRZ1NQUy1GMUFuRmRvZG1mVnN5MVdPSWFLSzQ?oc=5",
+      "pubDate": "Sun, 07 Jun 2026 07:00:00 GMT",
+      "source": "경기일보",
       "query": "송영길 연수갑"
     },
     {
@@ -233,20 +254,6 @@
       "query": "송영길 연수갑"
     },
     {
-      "title": "6.3 지선·보궐서 나타난 인천 연수갑 한지붕 두 민심",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50Xy05LThNTFlKaVBIYThFUUdyRFpQbXFUZ3dvNGlEY21NTU1KMGp3VkRfZVhYcXpMdG9YOUpyMEJnc2YtOVg0TWZveDZUc25sWklxTXFxemIzalRhRUQ0T1ZHNFFsMEw0OFZZNC1wVS0?oc=5",
-      "pubDate": "Wed, 10 Jun 2026 07:00:00 GMT",
-      "source": "인천투데이",
-      "query": "송영길 연수갑"
-    },
-    {
-      "title": "친명계 김민석·송영길, 인천 당심 잡기 본격화",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15dlN4b0xLZ3c3MjIyaENXLXdwOVd5cXV1Vmd1MWlVd3BFdno0UVgwQUFLNFRfY2Q5b2NKYWNQY1Vra3ByMWpkX0pUaDhfaV9vMG85Nmc5WWltNHVyLUdXNWI2RWd4NjBSWHhnSjBhTDU?oc=5",
-      "pubDate": "Thu, 23 Jul 2026 07:00:00 GMT",
-      "source": "인천일보",
-      "query": "송영길 연수갑"
-    },
-    {
       "title": "인천 보궐선거 당선 한 달…송영길·김남준, 정치적 존재감 키우기",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAySS1CbU9QcXRqTVlGT1pld3VrVldRZ25ZTk9PakxWTWpBRGt4MWkyVmIyUGVEamFtOTlOZnpNOEpyS3pqUzFnd1RpWHEyLWtzS3hDc1NJaUxiRFROd01sWTZR?oc=5",
       "pubDate": "Wed, 08 Jul 2026 07:00:00 GMT",
@@ -254,10 +261,10 @@
       "query": "송영길 연수갑"
     },
     {
-      "title": "송영길 인천 연수갑 국회의원 당선자 [재보선 당선 소감]",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52UXhQclB2LWNDMThXRzFLZkVkdW5Gam9hTjFhMFNIaldkYXRJNFRNNGZVZ1VmN2pWU21IYmpNY3VRZ1NQUy1GMUFuRmRvZG1mVnN5MVdPSWFLSzQ?oc=5",
-      "pubDate": "Sun, 07 Jun 2026 07:00:00 GMT",
-      "source": "경기일보",
+      "title": "친명계 김민석·송영길, 인천 당심 잡기 본격화",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15dlN4b0xLZ3c3MjIyaENXLXdwOVd5cXV1Vmd1MWlVd3BFdno0UVgwQUFLNFRfY2Q5b2NKYWNQY1Vra3ByMWpkX0pUaDhfaV9vMG85Nmc5WWltNHVyLUdXNWI2RWd4NjBSWHhnSjBhTDU?oc=5",
+      "pubDate": "Thu, 23 Jul 2026 07:00:00 GMT",
+      "source": "인천일보",
       "query": "송영길 연수갑"
     },
     {
@@ -278,13 +285,6 @@
       "title": "송영길 당 대표 출마 선언…수도권·호남 당심 최대 변수",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04cE1iWFdIQWQ2c3V1NlV0ZHZ2cktpNXQzdnhwN3pZQk55ZDVwdXBBOTlTZG1vajFQeUdZRVJRSFVrZnBrYXZwZ2l1bXZZLVpDNk9MU18wT1lSclZleXppdlo2NVAyYktRQWIxRmwya2s?oc=5",
       "pubDate": "Tue, 07 Jul 2026 07:00:00 GMT",
-      "source": "인천일보",
-      "query": "송영길 연수갑"
-    },
-    {
-      "title": "송영길·김민석·정청래 민주당 당 대표 후보 3인 예비경선 통과",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zdzk4TkhzTXlWZ1pweGF1LVBIdXU0V0hkbFp1bUpBd3VWMlVsZUZtSnB5OFJXU1NoWlkweGpwenlmQWpudmItTTFYUk01OVVldDlBS2V1ck40bG03d0o4eWxUVGcyQkQ3UV9mMW01eE4?oc=5",
-      "pubDate": "Thu, 23 Jul 2026 07:00:00 GMT",
       "source": "인천일보",
       "query": "송영길 연수갑"
     }
