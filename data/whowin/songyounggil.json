@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T10:17:01Z",
+  "updated_at": "2026-12-10T02:35:52Z",
   "district": "인천 연수구갑",
   "election_date": "2026-06-03",
   "candidates": [
@@ -49,15 +49,15 @@
       "n": 3
     },
     {
+      "k": "전대",
+      "n": 3
+    },
+    {
       "k": "청학역",
       "n": 2
     },
     {
       "k": "송도유원지",
-      "n": 2
-    },
-    {
-      "k": "전대",
       "n": 2
     },
     {
@@ -74,12 +74,12 @@
     }
   ],
   "sentiment": {
-    "positive": 33,
+    "positive": 34,
     "negative": 2,
-    "neutral": 45,
-    "positive_pct": 41.2,
+    "neutral": 44,
+    "positive_pct": 42.5,
     "negative_pct": 2.5,
-    "neutral_pct": 56.2
+    "neutral_pct": 55.0
   },
   "articles": [
     {
@@ -174,6 +174,13 @@
       "query": "송영길 연수갑"
     },
     {
+      "title": "민주 송영길, 인천 연수갑 국회의원 당선 확실",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fY3kwbm1Pa29VQlRiNUZoRDUzT2lZLW96dG5ibDVNRGhQZ2s3VWdsVE14b0hFQkNSQ1ZEX1BtOUhzbmNpd21sZDlQendqNThHS3ljSlNScHdiRGRtbV90M1FpZXJUV2VYMGtsLU5SOUJIaU5M?oc=5",
+      "pubDate": "Thu, 04 Jun 2026 07:00:00 GMT",
+      "source": "한겨레",
+      "query": "송영길 연수갑"
+    },
+    {
       "title": "송영길, 연수갑 보궐 승리 ‘6선’ 달성··· 민주당 당권 도전 신호탄",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94UWtDU0xQVTR0X1B6YlZaS3g0VjlJdjQ2VV95QjZ3MlZKN0FjQUZ3N2xWeHRtNVQ3NnhUcFdWUmtmU0ZTaVJxaS1COS1FSjlIUFdGZlZROVc5Q1NyVWxDSV9UQUxJYkhOTHlNYXJpWno?oc=5",
       "pubDate": "Thu, 04 Jun 2026 07:00:00 GMT",
@@ -188,17 +195,17 @@
       "query": "송영길 연수갑"
     },
     {
+      "title": "[6·3 지선] 인천 연수갑 송영길 당선 유력…6선 고지 코앞",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBaOWdyeUdyVEZtSnRMT2NaMFh5NHpRazAta3Q5R04wQjFoNW8waExUYmhDSFpyQTBhSmRZR0ZEWlpqVlN2Y05qNElrdkpuN21YRGdrUTNpa0lOdjDSAWBBVV95cUxNbHA1MXVDeVViNkxkUHJacEMyVml2cS1mODJLZ0JIUGlZSmtEMEdoWjdBMGRfbnhwcWVVcHZYVWJ6MjNUZWRLQjNpc0FJNGJtYVNGSEpMeFNWR1U1WEJYb0M?oc=5",
+      "pubDate": "Thu, 04 Jun 2026 07:00:00 GMT",
+      "source": "연합뉴스",
+      "query": "송영길 연수갑"
+    },
+    {
       "title": "[포토] 출구조사 민주당 ‘우세’…환호하는 송영길 캠프",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE51UWFtS3FoeHBsREJmZzh4clFEdFZKMWdPQWVqTElmTTVYa0VEcHgzTTZnU2xFaWRpYVh5alZCQjFwVnZRcUZpaS1TNWM1MWEweGNDS1FTbEsyNko3MldUZWZVQ2h3Wk04QzU0TXl6a3I?oc=5",
       "pubDate": "Wed, 03 Jun 2026 07:00:00 GMT",
       "source": "인천일보",
-      "query": "송영길 연수갑"
-    },
-    {
-      "title": "이재호 연수구청장, 송영길 ‘부영 부지 이주대책’ 제안 비판…“주민 건강권 외면”",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NUkpsOThtY3VuM2VvNWtZMUhmSjJGMEZ5N3dUQ2xXS0hHVFJoTjJiYjltdm9UY1h6UmJBTzFxMGhBQ1BQVHJ1elJKSTZvOEduQ2NtamlaTkk1Yjg?oc=5",
-      "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT",
-      "source": "경기일보",
       "query": "송영길 연수갑"
     },
     {
@@ -227,6 +234,13 @@
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB3alRyckdNX2h1X3JMVGp5MUZNMklTVlNvMU4yZnB2MU5vWFNNQ1JlT29rajFicDRXZFZQM3F0aVQzWlZVdTZhM3VqYW16RTN4bDN3bA?oc=5",
       "pubDate": "Thu, 04 Jun 2026 07:00:00 GMT",
       "source": "JTBC",
+      "query": "송영길 연수갑"
+    },
+    {
+      "title": "이재호 연수구청장, 송영길 ‘부영 부지 이주대책’ 제안 비판…“주민 건강권 외면”",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NUkpsOThtY3VuM2VvNWtZMUhmSjJGMEZ5N3dUQ2xXS0hHVFJoTjJiYjltdm9UY1h6UmJBTzFxMGhBQ1BQVHJ1elJKSTZvOEduQ2NtamlaTkk1Yjg?oc=5",
+      "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT",
+      "source": "경기일보",
       "query": "송영길 연수갑"
     },
     {
@@ -276,20 +290,6 @@
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9JMzU3NEtjb3lUZnJ0bVBZdmZrR2dkeVpjc2E5MWFqQ0d6aTRJTjg2dkZwTjlKempQY2hwX3ppTEhhT2xkX1hTT0ktQmRyZlViTVNqbi1nalI2c0NnSTUyaVZkV3RLTEptbWMyTjZ3VQ?oc=5",
       "pubDate": "Thu, 04 Jun 2026 07:00:00 GMT",
       "source": "중부일보",
-      "query": "송영길 연수갑"
-    },
-    {
-      "title": "송영길, 인천 연수갑 보궐선거 승리…정치적 재기 넘어 6선 고지",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5lZlRBZENmaHZMYnRwcmlaV09HTVd0TDVvVTE4bXZ2WXdqSV9CZzdQRnRZai1rNHNkODUxUXdvWVhxNDB5V0xQX0puN1U1NFRwcDRtMHBYYUFhOE5XZUcwZG42WVZDZkFuTlJr?oc=5",
-      "pubDate": "Thu, 04 Jun 2026 07:00:00 GMT",
-      "source": "일간투데이",
-      "query": "송영길 연수갑"
-    },
-    {
-      "title": "[6·3 지선] 송영길, 인천 연수갑 당선…'6선'으로 원내 복귀",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00elNQOVpMcHZicTlwTkFoSlNDYUJaM0tReVk5cmI1YzVRZzZkVmh5UUxmVXVnSGdPdXhGZlhzc1VYYzFmcWxvRUoya1dRR213R2lVNFg2a0thQQ?oc=5",
-      "pubDate": "Thu, 04 Jun 2026 07:00:00 GMT",
-      "source": "뉴스1",
       "query": "송영길 연수갑"
     }
   ]
