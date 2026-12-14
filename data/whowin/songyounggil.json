@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T00:38:06Z",
+  "updated_at": "2026-12-14T18:43:39Z",
   "district": "인천 연수구갑",
   "election_date": "2026-06-03",
   "candidates": [
@@ -70,12 +70,12 @@
     }
   ],
   "sentiment": {
-    "positive": 28,
+    "positive": 27,
     "negative": 2,
-    "neutral": 50,
-    "positive_pct": 35.0,
+    "neutral": 51,
+    "positive_pct": 33.8,
     "negative_pct": 2.5,
-    "neutral_pct": 62.5
+    "neutral_pct": 63.7
   },
   "articles": [
     {
@@ -83,6 +83,13 @@
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44NDJsa0wwcWVCTEVOM1N2QTl3T0hlOEVHMFNUcTVscjl2ZDc0bFRCU004ZmhjRnVjbUtVWWRFdXU3YWhXTldOYkZleE9lR0RMaXkwMXBualBHQW1mRk5WbkVIcG54N0RTcjlTaWhlc3o?oc=5",
       "pubDate": "Thu, 10 Dec 2026 05:58:00 GMT",
       "source": "인천일보",
+      "query": "송영길 연수갑"
+    },
+    {
+      "title": "송영길 의원 ‘800조 반도체 메가 프로젝트’ 초청 특강",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FQUppcXRQZWFhY19GbmpSU3U0SlpwMGhlalMwbHJkQ194RDQxdHFfYUQ2YUFsQWdrcEcxS0tSOGZ1eGFiUXZFNTVzZVlqb0o4aVpSYk9n?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 08:36:06 GMT",
+      "source": "헤럴드경제",
       "query": "송영길 연수갑"
     },
     {
@@ -114,13 +121,6 @@
       "query": "송영길 연수갑"
     },
     {
-      "title": "송영길 “PX 물품 되팔이 안돼...부정유통방지법 대표 발의”",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ScnpoS1pxS2VLak1aVTAzSTkzaGhsUVg4UGtxTzVWOXpPWW13eC1QRHBYWkxjNzRXSFJqV2doRjJoNUNwbmVreUlpMVpqa2Z5YUpvQWdrTQ?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 06:56:54 GMT",
-      "source": "헤럴드경제",
-      "query": "송영길 연수갑"
-    },
-    {
       "title": "이재호 연수구청장, 송영길 의원 사과 촉구...“부영 부지 토양정화 먼저”",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12ckxnU3pKTEtRYmc2TEsyUTI0dmsyMlBjNC1pTjZ4OWdheVZOZTVpX1NQeWp0T0RPQkRIdDZLVGNkRGItR0tXQkVPdzhaejcyMXNBa25SVWgtRjNIS0E4VUFpWVhvUlc0SGhV?oc=5",
       "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT",
@@ -135,17 +135,17 @@
       "query": "송영길 연수갑"
     },
     {
-      "title": "송영길 “청학역 중투심 조건부 통과… 개통 일정 챙길 것”",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZVmdFM3lfdWp0Z3R1SzJKdjUyWUtnWUc3NXR0SDllZDdscm1yZXpuNDRfdi1aX2JMelBmcEhWWWFOZTZvOU9RQjZwN2ZDYVRCUHJhLWZVWExYRDd4TUFDdFYxM2FTVGNGd3c?oc=5",
-      "pubDate": "Thu, 15 Oct 2026 07:00:00 GMT",
-      "source": "천지일보",
-      "query": "송영길 연수갑"
-    },
-    {
       "title": "[송영길 ⑤] 떠났던 국회로 돌아오다…구속·재판·무죄, 그리고 6선",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Ya2pnNHkxNllRS3VPaWF3VDJ6Zjg3UXplVE14bndyckJkZ3NFUmZZMHI3Q0dqVTRfMmdBUzFySDJUUmdnQTVFSlF4WmVEdFdYMmlldFdzZlU4R0hDNkZNck8waVRRYm5M?oc=5",
       "pubDate": "Mon, 19 Oct 2026 07:00:00 GMT",
       "source": "시사프리즘",
+      "query": "송영길 연수갑"
+    },
+    {
+      "title": "송영길 “청학역 중투심 조건부 통과… 개통 일정 챙길 것”",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZVmdFM3lfdWp0Z3R1SzJKdjUyWUtnWUc3NXR0SDllZDdscm1yZXpuNDRfdi1aX2JMelBmcEhWWWFOZTZvOU9RQjZwN2ZDYVRCUHJhLWZVWExYRDd4TUFDdFYxM2FTVGNGd3c?oc=5",
+      "pubDate": "Thu, 15 Oct 2026 07:00:00 GMT",
+      "source": "천지일보",
       "query": "송영길 연수갑"
     },
     {
@@ -226,17 +226,17 @@
       "query": "송영길 연수갑"
     },
     {
-      "title": "[종합] 송영길 “2030 없는 민주당 미래 없다”…‘집권 여당 책임론’으로 당권 도전",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5pa01RaHJPbmhLc2NFWVYwczhuT05aNHJRQk9JalYtc19uSjdlOEpvakN0c0NJeEJ2ZGpSR2pjOUVnQ0pnTWthR1ZTV19NbWxBWW02WC1qcU9nYlBJX3JXVW5pMV80OVlkMHgzcHpfOEk?oc=5",
-      "pubDate": "Wed, 08 Jul 2026 07:00:00 GMT",
-      "source": "인천일보",
-      "query": "송영길 연수갑"
-    },
-    {
       "title": "친명계 김민석·송영길, 인천 당심 잡기 본격화",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15dlN4b0xLZ3c3MjIyaENXLXdwOVd5cXV1Vmd1MWlVd3BFdno0UVgwQUFLNFRfY2Q5b2NKYWNQY1Vra3ByMWpkX0pUaDhfaV9vMG85Nmc5WWltNHVyLUdXNWI2RWd4NjBSWHhnSjBhTDU?oc=5",
       "pubDate": "Thu, 23 Jul 2026 07:00:00 GMT",
       "source": "인천일보",
+      "query": "송영길 연수갑"
+    },
+    {
+      "title": "송영길, 당대표 출마 선언 \"6·3 지선은 승리 외피 쓴 패배, 검증된 사람 필요\"",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyMHZETGs5YnpiaGQ4Wi01amkxNFMzbG5yM2FVUFVGaDB3eV9kU2pfcHhYbUc1N3FVb25VdVMyamRyVGdkRTJGcFNMaU1BcTNPaGxTWFUxXy1tUEJ4eW5oQmRMY1JhWDhBb2dBYWVwTk0?oc=5",
+      "pubDate": "Wed, 08 Jul 2026 07:00:00 GMT",
+      "source": "인천투데이",
       "query": "송영길 연수갑"
     },
     {
@@ -254,24 +254,17 @@
       "query": "송영길 연수갑"
     },
     {
-      "title": "송영길 의원, 서해 5도 해병대 장병 4,500명 생활용수 부족·노후 배관 개선 촉구",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52dGhJTnVpNkRwdjJRbXV6UHhRVExPdktxTU9ENHBHaVBjNG9aMVBIVnhzekY4SlVTazljb3ZjQVROUGFra1Z6SnpiS3hPcnNCcVFOMEFFUUxURndjQnV1N0VsVHhUclFM?oc=5",
-      "pubDate": "Tue, 20 Oct 2026 07:00:00 GMT",
-      "source": "경인매일",
-      "query": "송영길 연수갑"
-    },
-    {
-      "title": "송영길, 당대표 출마 선언 \"6·3 지선은 승리 외피 쓴 패배, 검증된 사람 필요\"",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyMHZETGs5YnpiaGQ4Wi01amkxNFMzbG5yM2FVUFVGaDB3eV9kU2pfcHhYbUc1N3FVb25VdVMyamRyVGdkRTJGcFNMaU1BcTNPaGxTWFUxXy1tUEJ4eW5oQmRMY1JhWDhBb2dBYWVwTk0?oc=5",
+      "title": "[종합] 송영길 “2030 없는 민주당 미래 없다”…‘집권 여당 책임론’으로 당권 도전",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5pa01RaHJPbmhLc2NFWVYwczhuT05aNHJRQk9JalYtc19uSjdlOEpvakN0c0NJeEJ2ZGpSR2pjOUVnQ0pnTWthR1ZTV19NbWxBWW02WC1qcU9nYlBJX3JXVW5pMV80OVlkMHgzcHpfOEk?oc=5",
       "pubDate": "Wed, 08 Jul 2026 07:00:00 GMT",
-      "source": "인천투데이",
+      "source": "인천일보",
       "query": "송영길 연수갑"
     },
     {
-      "title": "송영길·김민석·정청래 민주당 당 대표 후보 3인 예비경선 통과",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zdzk4TkhzTXlWZ1pweGF1LVBIdXU0V0hkbFp1bUpBd3VWMlVsZUZtSnB5OFJXU1NoWlkweGpwenlmQWpudmItTTFYUk01OVVldDlBS2V1ck40bG03d0o4eWxUVGcyQkQ3UV9mMW01eE4?oc=5",
-      "pubDate": "Thu, 23 Jul 2026 07:00:00 GMT",
-      "source": "인천일보",
+      "title": "송영길, 정치적 기반 인천서도 3위…호남·수도권 ‘승부처’",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBmdmlSTGZ4SmdzY3BITks0ODZCTGFXbVlyaEJUZENaNExSOXlGenR3Qm9FX05LNTE4OUlUaGQ0N0JUZ0phLTRVLS01UzhzcXd0bG90MkhtYTZaWUt0RWpTNHVR?oc=5",
+      "pubDate": "Mon, 10 Aug 2026 07:00:00 GMT",
+      "source": "경기신문",
       "query": "송영길 연수갑"
     },
     {
@@ -282,9 +275,16 @@
       "query": "송영길 연수갑"
     },
     {
-      "title": "송영길 당 대표 출마 선언…수도권·호남 당심 최대 변수",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04cE1iWFdIQWQ2c3V1NlV0ZHZ2cktpNXQzdnhwN3pZQk55ZDVwdXBBOTlTZG1vajFQeUdZRVJRSFVrZnBrYXZwZ2l1bXZZLVpDNk9MU18wT1lSclZleXppdlo2NVAyYktRQWIxRmwya2s?oc=5",
-      "pubDate": "Tue, 07 Jul 2026 07:00:00 GMT",
+      "title": "송영길 의원, 서해 5도 해병대 장병 4,500명 생활용수 부족·노후 배관 개선 촉구",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52dGhJTnVpNkRwdjJRbXV6UHhRVExPdktxTU9ENHBHaVBjNG9aMVBIVnhzekY4SlVTazljb3ZjQVROUGFra1Z6SnpiS3hPcnNCcVFOMEFFUUxURndjQnV1N0VsVHhUclFM?oc=5",
+      "pubDate": "Tue, 20 Oct 2026 07:00:00 GMT",
+      "source": "경인매일",
+      "query": "송영길 연수갑"
+    },
+    {
+      "title": "송영길·김민석·정청래 민주당 당 대표 후보 3인 예비경선 통과",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zdzk4TkhzTXlWZ1pweGF1LVBIdXU0V0hkbFp1bUpBd3VWMlVsZUZtSnB5OFJXU1NoWlkweGpwenlmQWpudmItTTFYUk01OVVldDlBS2V1ck40bG03d0o4eWxUVGcyQkQ3UV9mMW01eE4?oc=5",
+      "pubDate": "Thu, 23 Jul 2026 07:00:00 GMT",
       "source": "인천일보",
       "query": "송영길 연수갑"
     }
