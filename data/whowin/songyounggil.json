@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T01:43:20Z",
+  "updated_at": "2026-12-17T09:23:07Z",
   "district": "인천 연수구갑",
   "election_date": "2026-06-03",
   "candidates": [
@@ -41,12 +41,12 @@
   "n_articles": 80,
   "keywords": [
     {
-      "k": "이재명",
+      "k": "전대",
       "n": 5
     },
     {
-      "k": "전대",
-      "n": 5
+      "k": "이재명",
+      "n": 4
     },
     {
       "k": "청학역",
@@ -61,21 +61,17 @@
       "n": 1
     },
     {
-      "k": "박찬대",
-      "n": 1
-    },
-    {
       "k": "전당대회",
       "n": 1
     }
   ],
   "sentiment": {
-    "positive": 28,
+    "positive": 29,
     "negative": 2,
-    "neutral": 50,
-    "positive_pct": 35.0,
+    "neutral": 49,
+    "positive_pct": 36.2,
     "negative_pct": 2.5,
-    "neutral_pct": 62.5
+    "neutral_pct": 61.3
   },
   "articles": [
     {
@@ -163,17 +159,17 @@
       "query": "송영길 연수갑"
     },
     {
-      "title": "송영길 “PX 물품 되팔이 안돼...부정유통방지법 대표 발의”",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ScnpoS1pxS2VLak1aVTAzSTkzaGhsUVg4UGtxTzVWOXpPWW13eC1QRHBYWkxjNzRXSFJqV2doRjJoNUNwbmVreUlpMVpqa2Z5YUpvQWdrTQ?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 06:56:54 GMT",
-      "source": "헤럴드경제",
-      "query": "송영길 연수갑"
-    },
-    {
       "title": "송영길 의원, 이재명 대통령 특보 위촉 후 첫 방일 “이 대통령 실용외교 전했다”",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB1cmtXNGFLWlNWaFFxcVlJSzRYUnZZbUpJWTBTYTVkZV9kaTdHYnZYUG43ZEUyQVIyaGJkT29ETGZXUHlOYkhBOERZLXpXWWlkR3VxYy1oVkRvaGlPX2txX1Q1aUlIeFlfUnY3NEkxNHg?oc=5",
       "pubDate": "Mon, 02 Nov 2026 08:00:00 GMT",
       "source": "인천일보",
+      "query": "송영길 연수갑"
+    },
+    {
+      "title": "송영길 “PX 물품 되팔이 안돼...부정유통방지법 대표 발의”",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ScnpoS1pxS2VLak1aVTAzSTkzaGhsUVg4UGtxTzVWOXpPWW13eC1QRHBYWkxjNzRXSFJqV2doRjJoNUNwbmVreUlpMVpqa2Z5YUpvQWdrTQ?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 06:56:54 GMT",
+      "source": "헤럴드경제",
       "query": "송영길 연수갑"
     },
     {
@@ -268,17 +264,17 @@
       "query": "송영길 연수갑"
     },
     {
-      "title": "송영길, 정치적 기반 인천서도 3위…호남·수도권 ‘승부처’",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBmdmlSTGZ4SmdzY3BITks0ODZCTGFXbVlyaEJUZENaNExSOXlGenR3Qm9FX05LNTE4OUlUaGQ0N0JUZ0phLTRVLS01UzhzcXd0bG90MkhtYTZaWUt0RWpTNHVR?oc=5",
-      "pubDate": "Mon, 10 Aug 2026 07:00:00 GMT",
-      "source": "경기신문",
-      "query": "송영길 연수갑"
-    },
-    {
       "title": "송영길, 당대표 출마 선언 \"6·3 지선은 승리 외피 쓴 패배, 검증된 사람 필요\"",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyMHZETGs5YnpiaGQ4Wi01amkxNFMzbG5yM2FVUFVGaDB3eV9kU2pfcHhYbUc1N3FVb25VdVMyamRyVGdkRTJGcFNMaU1BcTNPaGxTWFUxXy1tUEJ4eW5oQmRMY1JhWDhBb2dBYWVwTk0?oc=5",
       "pubDate": "Wed, 08 Jul 2026 07:00:00 GMT",
       "source": "인천투데이",
+      "query": "송영길 연수갑"
+    },
+    {
+      "title": "송영길, 정치적 기반 인천서도 3위…호남·수도권 ‘승부처’",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBmdmlSTGZ4SmdzY3BITks0ODZCTGFXbVlyaEJUZENaNExSOXlGenR3Qm9FX05LNTE4OUlUaGQ0N0JUZ0phLTRVLS01UzhzcXd0bG90MkhtYTZaWUt0RWpTNHVR?oc=5",
+      "pubDate": "Mon, 10 Aug 2026 07:00:00 GMT",
+      "source": "경기신문",
       "query": "송영길 연수갑"
     },
     {
