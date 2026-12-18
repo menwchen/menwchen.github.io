@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T04:29:33Z",
+  "updated_at": "2026-12-18T12:11:03Z",
   "district": "인천 연수구갑",
   "election_date": "2026-06-03",
   "candidates": [
@@ -41,11 +41,11 @@
   "n_articles": 80,
   "keywords": [
     {
-      "k": "전대",
+      "k": "이재명",
       "n": 5
     },
     {
-      "k": "이재명",
+      "k": "전대",
       "n": 4
     },
     {
@@ -58,6 +58,10 @@
     },
     {
       "k": "GTX-B",
+      "n": 1
+    },
+    {
+      "k": "제2경인선",
       "n": 1
     },
     {
@@ -156,17 +160,17 @@
       "query": "송영길 연수갑"
     },
     {
-      "title": "송영길 “PX 물품 되팔이 안돼...부정유통방지법 대표 발의”",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ScnpoS1pxS2VLak1aVTAzSTkzaGhsUVg4UGtxTzVWOXpPWW13eC1QRHBYWkxjNzRXSFJqV2doRjJoNUNwbmVreUlpMVpqa2Z5YUpvQWdrTQ?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 06:56:54 GMT",
-      "source": "헤럴드경제",
-      "query": "송영길 연수갑"
-    },
-    {
       "title": "송영길 의원, 이재명 대통령 특보 위촉 후 첫 방일 “이 대통령 실용외교 전했다”",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB1cmtXNGFLWlNWaFFxcVlJSzRYUnZZbUpJWTBTYTVkZV9kaTdHYnZYUG43ZEUyQVIyaGJkT29ETGZXUHlOYkhBOERZLXpXWWlkR3VxYy1oVkRvaGlPX2txX1Q1aUlIeFlfUnY3NEkxNHg?oc=5",
       "pubDate": "Mon, 02 Nov 2026 08:00:00 GMT",
       "source": "인천일보",
+      "query": "송영길 연수갑"
+    },
+    {
+      "title": "송영길 “PX 물품 되팔이 안돼...부정유통방지법 대표 발의”",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ScnpoS1pxS2VLak1aVTAzSTkzaGhsUVg4UGtxTzVWOXpPWW13eC1QRHBYWkxjNzRXSFJqV2doRjJoNUNwbmVreUlpMVpqa2Z5YUpvQWdrTQ?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 06:56:54 GMT",
+      "source": "헤럴드경제",
       "query": "송영길 연수갑"
     },
     {
@@ -226,13 +230,6 @@
       "query": "송영길 연수갑"
     },
     {
-      "title": "송영길 의원 “AI 반도체 이후 승부처는 바이오”",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxM2IxRHlDVVJXTHNXWjQ0ZThGY3JsN0x3TmJ0cFNma2R0UTVkb3Q0SjdoOTFpaGdKUTAwd1ZtYWd5U1U2a05kdEE4Wi1zMkZCRElJanhZekNGUlphVmM4aHpDWjNpRUFXd1ZTT2tMbGk?oc=5",
-      "pubDate": "Thu, 09 Jul 2026 07:00:00 GMT",
-      "source": "인천일보",
-      "query": "송영길 연수갑"
-    },
-    {
       "title": "송영길 \"전대 낙선했지만 얻은 게 더 많아…이제 지역구 집중\"",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53V3NOTVdOcXBSSXExRjdEbEhsWmNMRWdDSi1tUXpGREM4bVU3VzBFQUZEVzR1akpVeVJEUzhwUC02VUF4bC1DUzZUYURtWlVSbGJqOQ?oc=5",
       "pubDate": "Mon, 31 Aug 2026 07:00:00 GMT",
@@ -240,9 +237,23 @@
       "query": "송영길 연수갑"
     },
     {
+      "title": "송영길 의원 “AI 반도체 이후 승부처는 바이오”",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxM2IxRHlDVVJXTHNXWjQ0ZThGY3JsN0x3TmJ0cFNma2R0UTVkb3Q0SjdoOTFpaGdKUTAwd1ZtYWd5U1U2a05kdEE4Wi1zMkZCRElJanhZekNGUlphVmM4aHpDWjNpRUFXd1ZTT2tMbGk?oc=5",
+      "pubDate": "Thu, 09 Jul 2026 07:00:00 GMT",
+      "source": "인천일보",
+      "query": "송영길 연수갑"
+    },
+    {
       "title": "친명계 김민석·송영길, 인천 당심 잡기 본격화",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15dlN4b0xLZ3c3MjIyaENXLXdwOVd5cXV1Vmd1MWlVd3BFdno0UVgwQUFLNFRfY2Q5b2NKYWNQY1Vra3ByMWpkX0pUaDhfaV9vMG85Nmc5WWltNHVyLUdXNWI2RWd4NjBSWHhnSjBhTDU?oc=5",
       "pubDate": "Thu, 23 Jul 2026 07:00:00 GMT",
+      "source": "인천일보",
+      "query": "송영길 연수갑"
+    },
+    {
+      "title": "송영길, 홍준표와 오찬 뒤 ‘신천지 경선 개입설’ 공개…민주 전대 쟁점 부상",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuUGRuVUIzbnpIbURZRUpsQTNNOUFWZm1TTDJHc01KMTVwZTVMZnpZNU9iYTZja3FCOU5TQWdjQk1QUDZvaGFyOXNvUl9oOUIxR3cwWVlGX2xEZHBxU3pTV0tGbVhiU0dvLWRTU1BYdkk?oc=5",
+      "pubDate": "Wed, 22 Jul 2026 07:00:00 GMT",
       "source": "인천일보",
       "query": "송영길 연수갑"
     },
@@ -257,13 +268,6 @@
       "title": "[종합] 송영길 “2030 없는 민주당 미래 없다”…‘집권 여당 책임론’으로 당권 도전",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5pa01RaHJPbmhLc2NFWVYwczhuT05aNHJRQk9JalYtc19uSjdlOEpvakN0c0NJeEJ2ZGpSR2pjOUVnQ0pnTWthR1ZTV19NbWxBWW02WC1qcU9nYlBJX3JXVW5pMV80OVlkMHgzcHpfOEk?oc=5",
       "pubDate": "Wed, 08 Jul 2026 07:00:00 GMT",
-      "source": "인천일보",
-      "query": "송영길 연수갑"
-    },
-    {
-      "title": "송영길, 홍준표와 오찬 뒤 ‘신천지 경선 개입설’ 공개…민주 전대 쟁점 부상",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuUGRuVUIzbnpIbURZRUpsQTNNOUFWZm1TTDJHc01KMTVwZTVMZnpZNU9iYTZja3FCOU5TQWdjQk1QUDZvaGFyOXNvUl9oOUIxR3cwWVlGX2xEZHBxU3pTV0tGbVhiU0dvLWRTU1BYdkk?oc=5",
-      "pubDate": "Wed, 22 Jul 2026 07:00:00 GMT",
       "source": "인천일보",
       "query": "송영길 연수갑"
     },
