@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T21:52:35Z",
+  "updated_at": "2026-12-18T04:29:33Z",
   "district": "인천 연수구갑",
   "election_date": "2026-06-03",
   "candidates": [
@@ -41,12 +41,12 @@
   "n_articles": 80,
   "keywords": [
     {
-      "k": "이재명",
+      "k": "전대",
       "n": 5
     },
     {
-      "k": "전대",
-      "n": 5
+      "k": "이재명",
+      "n": 4
     },
     {
       "k": "청학역",
@@ -70,21 +70,14 @@
     }
   ],
   "sentiment": {
-    "positive": 26,
+    "positive": 29,
     "negative": 2,
-    "neutral": 52,
-    "positive_pct": 32.5,
+    "neutral": 49,
+    "positive_pct": 36.2,
     "negative_pct": 2.5,
-    "neutral_pct": 65.0
+    "neutral_pct": 61.3
   },
   "articles": [
-    {
-      "title": "정회 중에도 나홀로 공부중인 송영길 #송영길 #연수갑",
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9uRndtQzQ5dXNoNmdFUEI3OVEtZ1ZaZlRMMzZGczgtaDkycEZnQVF6a3czVDN1SU01RjFr?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 05:11:21 GMT",
-      "source": "Howl.Link",
-      "query": "송영길 연수갑"
-    },
     {
       "title": "PX서 싸게 사 온라인 되팔이…송영길 의원, ‘부정유통 방지법’ 발의",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44NDJsa0wwcWVCTEVOM1N2QTl3T0hlOEVHMFNUcTVscjl2ZDc0bFRCU004ZmhjRnVjbUtVWWRFdXU3YWhXTldOYkZleE9lR0RMaXkwMXBualBHQW1mRk5WbkVIcG54N0RTcjlTaWhlc3o?oc=5",
@@ -104,6 +97,13 @@
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NUkpsOThtY3VuM2VvNWtZMUhmSjJGMEZ5N3dUQ2xXS0hHVFJoTjJiYjltdm9UY1h6UmJBTzFxMGhBQ1BQVHJ1elJKSTZvOEduQ2NtamlaTkk1Yjg?oc=5",
       "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT",
       "source": "경기일보",
+      "query": "송영길 연수갑"
+    },
+    {
+      "title": "정회 중에도 나홀로 공부중인 송영길 #송영길 #연수갑",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9uRndtQzQ5dXNoNmdFUEI3OVEtZ1ZaZlRMMzZGczgtaDkycEZnQVF6a3czVDN1SU01RjFr?oc=5",
+      "pubDate": "Thu, 17 Dec 2026 05:11:21 GMT",
+      "source": "Howl.Link",
       "query": "송영길 연수갑"
     },
     {
@@ -156,10 +156,10 @@
       "query": "송영길 연수갑"
     },
     {
-      "title": "송영길 “청학역 중투심 통과, 2031년 본선과 동시 개통 총력”",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ocHB6SFBqTnBSclRDRjdkZW1STnhsYURINFhDTUZPSUJuWGlOci1wNHQ2bFZJdHFsRndITWdpRTFndmhQX0U0cm8xNDdCX20yOXRTTGV4b1lGTFE?oc=5",
-      "pubDate": "Thu, 15 Oct 2026 07:00:00 GMT",
-      "source": "경기일보",
+      "title": "송영길 “PX 물품 되팔이 안돼...부정유통방지법 대표 발의”",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ScnpoS1pxS2VLak1aVTAzSTkzaGhsUVg4UGtxTzVWOXpPWW13eC1QRHBYWkxjNzRXSFJqV2doRjJoNUNwbmVreUlpMVpqa2Z5YUpvQWdrTQ?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 06:56:54 GMT",
+      "source": "헤럴드경제",
       "query": "송영길 연수갑"
     },
     {
@@ -170,10 +170,10 @@
       "query": "송영길 연수갑"
     },
     {
-      "title": "송영길 “PX 물품 되팔이 안돼...부정유통방지법 대표 발의”",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ScnpoS1pxS2VLak1aVTAzSTkzaGhsUVg4UGtxTzVWOXpPWW13eC1QRHBYWkxjNzRXSFJqV2doRjJoNUNwbmVreUlpMVpqa2Z5YUpvQWdrTQ?oc=5",
-      "pubDate": "Thu, 10 Dec 2026 06:56:54 GMT",
-      "source": "헤럴드경제",
+      "title": "송영길 “청학역 중투심 통과, 2031년 본선과 동시 개통 총력”",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ocHB6SFBqTnBSclRDRjdkZW1STnhsYURINFhDTUZPSUJuWGlOci1wNHQ2bFZJdHFsRndITWdpRTFndmhQX0U0cm8xNDdCX20yOXRTTGV4b1lGTFE?oc=5",
+      "pubDate": "Thu, 15 Oct 2026 07:00:00 GMT",
+      "source": "경기일보",
       "query": "송영길 연수갑"
     },
     {
