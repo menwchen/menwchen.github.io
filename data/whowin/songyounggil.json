@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T14:54:01Z",
+  "updated_at": "2026-12-19T19:00:54Z",
   "district": "인천 연수구갑",
   "election_date": "2026-06-03",
   "candidates": [
@@ -49,11 +49,11 @@
       "n": 3
     },
     {
-      "k": "전대",
-      "n": 3
+      "k": "송도유원지",
+      "n": 2
     },
     {
-      "k": "송도유원지",
+      "k": "전대",
       "n": 2
     },
     {
@@ -66,12 +66,12 @@
     }
   ],
   "sentiment": {
-    "positive": 26,
+    "positive": 28,
     "negative": 2,
-    "neutral": 52,
-    "positive_pct": 32.5,
+    "neutral": 50,
+    "positive_pct": 35.0,
     "negative_pct": 2.5,
-    "neutral_pct": 65.0
+    "neutral_pct": 62.5
   },
   "articles": [
     {
@@ -121,13 +121,6 @@
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE83dGV0akJqaFNmTWhTV05uZDB2a1IzWnJPMkJjY3NtSEZpWHVtYy1mWUptVk5fUERiVDYwTkNxVVg2R1RqdmV4S215aHVNSGIxVWdieTZoaVUwLThhT2dxUnVGLWFHb19LVEtVZG1pWQ?oc=5",
       "pubDate": "Mon, 31 Aug 2026 07:00:00 GMT",
       "source": "기호일보",
-      "query": "송영길 연수갑"
-    },
-    {
-      "title": "송영길 의원, 전북 특별강연서 ‘전북 대전환 5대 비전’ 제시",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQa01oa05OLTR1ZlNZNGc4SGI5bnF5UkdVYS1XMklMb1JybEtNYmp2YzNyZkdQMU5fc1dBaUJBeGpIekpvWTZFeEZUdGpBUFByRTJvUkI2NF9Ub0VTTS1RZV9xVXVxSUdaMWdicW1yNFBnVW9NbG5LdERxbUZOYlVOS1NpaDV6NFk?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 09:03:00 GMT",
-      "source": "전북도민일보",
       "query": "송영길 연수갑"
     },
     {
@@ -281,6 +274,13 @@
       "title": "송영길, 홍준표와 오찬 뒤 ‘신천지 경선 개입설’ 공개…민주 전대 쟁점 부상",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuUGRuVUIzbnpIbURZRUpsQTNNOUFWZm1TTDJHc01KMTVwZTVMZnpZNU9iYTZja3FCOU5TQWdjQk1QUDZvaGFyOXNvUl9oOUIxR3cwWVlGX2xEZHBxU3pTV0tGbVhiU0dvLWRTU1BYdkk?oc=5",
       "pubDate": "Wed, 22 Jul 2026 07:00:00 GMT",
+      "source": "인천일보",
+      "query": "송영길 연수갑"
+    },
+    {
+      "title": "송영길 의원, 22대 국회 1호 법안 발의",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sVDRTOVZleExuQ2llZWI4Y0s2RmdsandNd2RZcFpTWHBtd1hrTDNFRXNNcHZQbUhldVFKMFRnQ1lPZ2E4aVNwRXRCX0tlNFdLdlJFMzExZFdzNHVsRVBlTF95WUZrTGFISllra2V1OGM?oc=5",
+      "pubDate": "Tue, 07 Jul 2026 07:00:00 GMT",
       "source": "인천일보",
       "query": "송영길 연수갑"
     }
