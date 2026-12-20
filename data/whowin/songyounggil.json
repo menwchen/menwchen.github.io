@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T23:45:30Z",
+  "updated_at": "2026-12-20T04:04:44Z",
   "district": "인천 연수구갑",
   "election_date": "2026-06-03",
   "candidates": [
@@ -66,12 +66,12 @@
     }
   ],
   "sentiment": {
-    "positive": 27,
+    "positive": 26,
     "negative": 2,
-    "neutral": 51,
-    "positive_pct": 33.8,
+    "neutral": 52,
+    "positive_pct": 32.5,
     "negative_pct": 2.5,
-    "neutral_pct": 63.7
+    "neutral_pct": 65.0
   },
   "articles": [
     {
@@ -98,7 +98,7 @@
     {
       "title": "송영길·유정복부터 윤상현·배준영까지…인천 총선 5대 승부처 ‘물밑 셈법’",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NUktnWk9TRDVlRGNJRmJ6SHJQOGQwc2ZpamtqYWlnVmgzRDNQTVFBZ1dZb185djRTLW5BcTcyZjhLYnpQUHdzdmtCMHo0T3ZtOFJManUzUTViaFJRV2lIc1RR?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 08:00:00 GMT",
+      "pubDate": "Mon, 07 Dec 2026 08:02:22 GMT",
       "source": "경기신문",
       "query": "송영길 연수갑"
     },
@@ -222,16 +222,16 @@
       "query": "송영길 연수갑"
     },
     {
-      "title": "인천 서해5도 해병대, 물 부족에 생활관은 낡아…송영길 “장병 생활여건 개선 촉구”",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxYlluVXpEWXFweVFCVTFGYzFhVjF0Q3VSdU9WbFRaUlAyVk4zM0NPZjFHaGdwZjB5UXlJZFlPSUYySG1INEZhRUltc0JhLWN6TGtuTC11eFIyTlk?oc=5",
-      "pubDate": "Tue, 20 Oct 2026 07:00:00 GMT",
+      "title": "GTX-B 청학역 주민들 “변전소 지반조사 허가해야”…송영길 “연수구 적극 협조해야”",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAycXhTMENHQ3BCR3dsSXlRZF9ES0VRUXVfc0tZVFlGWFBNcFgxQ2NyY0FlUG4zRHZCX09kSW05T1FxMlY3bHRtbTFFY29JQlpnUkNycDhBTFJ4UWM?oc=5",
+      "pubDate": "Tue, 22 Sep 2026 07:00:00 GMT",
       "source": "경기일보",
       "query": "송영길 연수갑"
     },
     {
-      "title": "GTX-B 청학역 주민들 “변전소 지반조사 허가해야”…송영길 “연수구 적극 협조해야”",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAycXhTMENHQ3BCR3dsSXlRZF9ES0VRUXVfc0tZVFlGWFBNcFgxQ2NyY0FlUG4zRHZCX09kSW05T1FxMlY3bHRtbTFFY29JQlpnUkNycDhBTFJ4UWM?oc=5",
-      "pubDate": "Tue, 22 Sep 2026 07:00:00 GMT",
+      "title": "인천 서해5도 해병대, 물 부족에 생활관은 낡아…송영길 “장병 생활여건 개선 촉구”",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxYlluVXpEWXFweVFCVTFGYzFhVjF0Q3VSdU9WbFRaUlAyVk4zM0NPZjFHaGdwZjB5UXlJZFlPSUYySG1INEZhRUltc0JhLWN6TGtuTC11eFIyTlk?oc=5",
+      "pubDate": "Tue, 20 Oct 2026 07:00:00 GMT",
       "source": "경기일보",
       "query": "송영길 연수갑"
     },
