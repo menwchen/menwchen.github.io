@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T21:13:43Z",
+  "updated_at": "2026-12-21T04:37:29Z",
   "district": "인천 연수구갑",
   "election_date": "2026-06-03",
   "candidates": [
@@ -74,21 +74,14 @@
     }
   ],
   "sentiment": {
-    "positive": 29,
+    "positive": 30,
     "negative": 2,
-    "neutral": 49,
-    "positive_pct": 36.2,
+    "neutral": 48,
+    "positive_pct": 37.5,
     "negative_pct": 2.5,
-    "neutral_pct": 61.3
+    "neutral_pct": 60.0
   },
   "articles": [
-    {
-      "title": "송영길 국회의원, 연수갑 하반기 특별교부세 44억 확보",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjejAxLWx5UDNwaDVfNmRXUmxScjBaZFgwS28yMS1jT24zOS1MUTB2bUZwMVQyaGp6ZDhBU2hvRkNBR1NxcEU4a2w3MS1Fdi1GbUVFTDBnSEJtbVNyNE9vMklXbHNlNlpCVFpmYmNB?oc=5",
-      "pubDate": "Sun, 20 Dec 2026 04:12:38 GMT",
-      "source": "국제뉴스",
-      "query": "송영길 연수갑"
-    },
     {
       "title": "송영길, 연수갑 특별교부세 44억원 확보…동춘 인라인경기장 현대화에 19억원",
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FbzBkZXlmWmRDenZHZEVQYk5BSjRsb2piSF8yeEZpVURDZjVTOS00X3VuU202dndLWThHYXlfZ2JFeV9vN3Vzb0tPbzFxU0d0NlR0ODRya3hYdw?oc=5",
@@ -97,10 +90,10 @@
       "query": "송영길 연수갑"
     },
     {
-      "title": "송영길, 18일 해남서 특강…'땅끝에서 유라시아까지'",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE44akk3WVItU2pGMHdmclB2SEs3WWxCVVRUb1RwaHdFQkZsV28xZERTZU9ILURVQk5lVEszR0YxaU5iY3FxMnR6dFNLMFJ5c2t2?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 04:59:24 GMT",
-      "source": "광주노컷",
+      "title": "송영길 국회의원, 연수갑 하반기 특별교부세 44억 확보",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjejAxLWx5UDNwaDVfNmRXUmxScjBaZFgwS28yMS1jT24zOS1MUTB2bUZwMVQyaGp6ZDhBU2hvRkNBR1NxcEU4a2w3MS1Fdi1GbUVFTDBnSEJtbVNyNE9vMklXbHNlNlpCVFpmYmNB?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 04:12:38 GMT",
+      "source": "국제뉴스",
       "query": "송영길 연수갑"
     },
     {
@@ -174,6 +167,13 @@
       "query": "송영길 연수갑"
     },
     {
+      "title": "송영길, 4년만에 화려한 복귀…인천 연수갑 당선 확실",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDbmZPRDhLangweGlJZ2l0OFdndHFUYTNhTElZa3U1dFJjWGc1SnljNm5NVHgwUmRpV0paUGluaFhBb0NUMndGcXMyNmM2SlZSYnhlUEtR?oc=5",
+      "pubDate": "Wed, 03 Jun 2026 07:00:00 GMT",
+      "source": "중앙일보",
+      "query": "송영길 연수갑"
+    },
+    {
       "title": "송영길, 연수갑 보궐 승리 ‘6선’ 달성··· 민주당 당권 도전 신호탄",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94UWtDU0xQVTR0X1B6YlZaS3g0VjlJdjQ2VV95QjZ3MlZKN0FjQUZ3N2xWeHRtNVQ3NnhUcFdWUmtmU0ZTaVJxaS1COS1FSjlIUFdGZlZROVc5Q1NyVWxDSV9UQUxJYkhOTHlNYXJpWno?oc=5",
       "pubDate": "Thu, 04 Jun 2026 07:00:00 GMT",
@@ -220,13 +220,6 @@
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NT01oUFNZbERtanlRNWw4NWJ5VVNlMmsxX2JxVWwwZVpvbC0xbFU1LVFaUVlNQ0VHbEFwOVhZa09ORGN2bEFaZzR3akdnellGbWpBck1Tc0lZdWfSAWBBVV95cUxOa2Q1UTBQMnRfaHc3ZTIwQ25UVnRrdnJIZ0ZQY2I5LWpJMk9FbDJUMUVMdjRreHkxZjJnZGExdGwxUUJ3VmstZFc5YkZaU2ZJd2psYnR1YkRXc1hVVmN5NE4?oc=5",
       "pubDate": "Thu, 04 Jun 2026 07:00:00 GMT",
       "source": "연합뉴스",
-      "query": "송영길 연수갑"
-    },
-    {
-      "title": "송영길, 4년만에 화려한 복귀…인천 연수갑 당선 확실",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDbmZPRDhLangweGlJZ2l0OFdndHFUYTNhTElZa3U1dFJjWGc1SnljNm5NVHgwUmRpV0paUGluaFhBb0NUMndGcXMyNmM2SlZSYnhlUEtR?oc=5",
-      "pubDate": "Wed, 03 Jun 2026 07:00:00 GMT",
-      "source": "중앙일보",
       "query": "송영길 연수갑"
     },
     {
@@ -290,6 +283,13 @@
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NUktnWk9TRDVlRGNJRmJ6SHJQOGQwc2ZpamtqYWlnVmgzRDNQTVFBZ1dZb185djRTLW5BcTcyZjhLYnpQUHdzdmtCMHo0T3ZtOFJManUzUTViaFJRV2lIc1RR?oc=5",
       "pubDate": "Mon, 07 Dec 2026 08:00:00 GMT",
       "source": "경기신문",
+      "query": "송영길 연수갑"
+    },
+    {
+      "title": "[6·3 인천 새 얼굴] '시장 출신 5선' 송영길, 연수갑서 국회 재입성",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE12X2NablRUR2RoX2tEVWh6RzJweVJTS0JxQmNMcWlpa21VUGZvNDVPLTlTRUdEeHAxNVR6djNMRl9KR3lIbjFoY2kyaTV5WFd4bDFTMG5GeVVuMW9PTDM2RHh2VE7SAWhBVV95cUxQZWFVS2VtZUxOQ3pBdlBqdHdBTVpSbHFLdnltbEY5dTNHV19ZV3BWRVJDTVNCM1RoRDZxcWEzSDZUdVdMSm5HVVozbjNmdnJKaXY0MWx6YWFvMGN5bUc2bVBRbHhCdGVtZA?oc=5",
+      "pubDate": "Thu, 04 Jun 2026 07:00:00 GMT",
+      "source": "경인방송 뉴스",
       "query": "송영길 연수갑"
     }
   ]
