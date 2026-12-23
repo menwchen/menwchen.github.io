@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T09:40:13Z",
+  "updated_at": "2026-12-23T18:47:20Z",
   "district": "인천 연수구갑",
   "election_date": "2026-06-03",
   "candidates": [
@@ -70,12 +70,12 @@
     }
   ],
   "sentiment": {
-    "positive": 24,
+    "positive": 25,
     "negative": 2,
-    "neutral": 54,
-    "positive_pct": 30.0,
+    "neutral": 53,
+    "positive_pct": 31.2,
     "negative_pct": 2.5,
-    "neutral_pct": 67.5
+    "neutral_pct": 66.2
   },
   "articles": [
     {
@@ -128,17 +128,17 @@
       "query": "송영길 연수갑"
     },
     {
-      "title": "이재호 인천 연수구청장, 송영길 의원에 공개 사과 요구…송도 테마파크 개발 갈등 확산",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54aUtVT1dJNTIyRFh0aG1LMUdwQjZQWmRCY2FpaWllb0Q4X0RZWEZDbS1YQjZSZ08zTHhsTUFpNzNCUkdHOHhaRVc2SGM0Z20xS3JvVzc2ZXZBQmc?oc=5",
-      "pubDate": "Fri, 27 Nov 2026 08:00:00 GMT",
-      "source": "에너지경제신문",
-      "query": "송영길 연수갑"
-    },
-    {
       "title": "송영길 의원, 전북 특별강연서 ‘전북 대전환 5대 비전’ 제시",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQa01oa05OLTR1ZlNZNGc4SGI5bnF5UkdVYS1XMklMb1JybEtNYmp2YzNyZkdQMU5fc1dBaUJBeGpIekpvWTZFeEZUdGpBUFByRTJvUkI2NF9Ub0VTTS1RZV9xVXVxSUdaMWdicW1yNFBnVW9NbG5LdERxbUZOYlVOS1NpaDV6NFk?oc=5",
       "pubDate": "Mon, 07 Dec 2026 09:03:00 GMT",
       "source": "전북도민일보",
+      "query": "송영길 연수갑"
+    },
+    {
+      "title": "이재호 인천 연수구청장, 송영길 의원에 공개 사과 요구…송도 테마파크 개발 갈등 확산",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54aUtVT1dJNTIyRFh0aG1LMUdwQjZQWmRCY2FpaWllb0Q4X0RZWEZDbS1YQjZSZ08zTHhsTUFpNzNCUkdHOHhaRVc2SGM0Z20xS3JvVzc2ZXZBQmc?oc=5",
+      "pubDate": "Fri, 27 Nov 2026 08:00:00 GMT",
+      "source": "에너지경제신문",
       "query": "송영길 연수갑"
     },
     {
@@ -184,17 +184,17 @@
       "query": "송영길 연수갑"
     },
     {
-      "title": "부영 송도테마파크 활용 두고 갈등 격화··· 이재호 “송영길, 노골적 막말”",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LVG5maFhKMUFWUGpMSXJqT0tJa0ROM0RKVV8tWFprWExhZERwY21mYjN6c1JLRE1DU0FBeXZUdnRqRlJzRWFqd2hqMjBhOFlJTE80VFQzbk41SFBwMjJoTFc1M0w5WmZhOV96cE9Vams?oc=5",
-      "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT",
-      "source": "인천투데이",
-      "query": "송영길 연수갑"
-    },
-    {
       "title": "송영길 “PX 물품 되팔이 안돼...부정유통방지법 대표 발의”",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ScnpoS1pxS2VLak1aVTAzSTkzaGhsUVg4UGtxTzVWOXpPWW13eC1QRHBYWkxjNzRXSFJqV2doRjJoNUNwbmVreUlpMVpqa2Z5YUpvQWdrTQ?oc=5",
       "pubDate": "Thu, 10 Dec 2026 06:56:54 GMT",
       "source": "헤럴드경제",
+      "query": "송영길 연수갑"
+    },
+    {
+      "title": "부영 송도테마파크 활용 두고 갈등 격화··· 이재호 “송영길, 노골적 막말”",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LVG5maFhKMUFWUGpMSXJqT0tJa0ROM0RKVV8tWFprWExhZERwY21mYjN6c1JLRE1DU0FBeXZUdnRqRlJzRWFqd2hqMjBhOFlJTE80VFQzbk41SFBwMjJoTFc1M0w5WmZhOV96cE9Vams?oc=5",
+      "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT",
+      "source": "인천투데이",
       "query": "송영길 연수갑"
     },
     {
