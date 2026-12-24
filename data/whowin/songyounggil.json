@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T18:47:20Z",
+  "updated_at": "2026-12-24T01:13:06Z",
   "district": "인천 연수구갑",
   "election_date": "2026-06-03",
   "candidates": [
@@ -70,12 +70,12 @@
     }
   ],
   "sentiment": {
-    "positive": 25,
+    "positive": 24,
     "negative": 2,
-    "neutral": 53,
-    "positive_pct": 31.2,
+    "neutral": 54,
+    "positive_pct": 30.0,
     "negative_pct": 2.5,
-    "neutral_pct": 66.2
+    "neutral_pct": 67.5
   },
   "articles": [
     {
@@ -108,7 +108,7 @@
     },
     {
       "title": "송영길 의원, 연수구 주민 숙업사업 해결… 청학동 등 전선 지중화사업 한전 승인 받아",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPYzJQQUdGdmlnY3B5SW1sVThvZ1lnQ0prTVBnLWNMb1dHM0lUSUhrZEQtODVWNkUwU0FPZ2x2VG5iWWlHOEkyZzMwODdZeDRubWtWQlRKejE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pU1JGVmpkOUxnNGVUbDJxaHppbmhobV9BTjBELU5talZPYVBnaGpwYjZqQU45V3hadjZzRExHS1VzNE10alFjZ2xGZjdwQ1N4ekJTR2VYZGN2d3VyYjVUb0t5dkFNU29aMjVJ?oc=5",
       "pubDate": "Tue, 22 Dec 2026 02:10:51 GMT",
       "source": "세계일보",
       "query": "송영길 연수갑"
@@ -191,17 +191,17 @@
       "query": "송영길 연수갑"
     },
     {
-      "title": "부영 송도테마파크 활용 두고 갈등 격화··· 이재호 “송영길, 노골적 막말”",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LVG5maFhKMUFWUGpMSXJqT0tJa0ROM0RKVV8tWFprWExhZERwY21mYjN6c1JLRE1DU0FBeXZUdnRqRlJzRWFqd2hqMjBhOFlJTE80VFQzbk41SFBwMjJoTFc1M0w5WmZhOV96cE9Vams?oc=5",
-      "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT",
-      "source": "인천투데이",
-      "query": "송영길 연수갑"
-    },
-    {
       "title": "송영길 “청학역 중투심 통과, 2031년 본선과 동시 개통 총력”",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ocHB6SFBqTnBSclRDRjdkZW1STnhsYURINFhDTUZPSUJuWGlOci1wNHQ2bFZJdHFsRndITWdpRTFndmhQX0U0cm8xNDdCX20yOXRTTGV4b1lGTFE?oc=5",
       "pubDate": "Thu, 15 Oct 2026 07:00:00 GMT",
       "source": "경기일보",
+      "query": "송영길 연수갑"
+    },
+    {
+      "title": "부영 송도테마파크 활용 두고 갈등 격화··· 이재호 “송영길, 노골적 막말”",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5LVG5maFhKMUFWUGpMSXJqT0tJa0ROM0RKVV8tWFprWExhZERwY21mYjN6c1JLRE1DU0FBeXZUdnRqRlJzRWFqd2hqMjBhOFlJTE80VFQzbk41SFBwMjJoTFc1M0w5WmZhOV96cE9Vams?oc=5",
+      "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT",
+      "source": "인천투데이",
       "query": "송영길 연수갑"
     },
     {
