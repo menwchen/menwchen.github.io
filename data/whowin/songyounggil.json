@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T01:07:16Z",
+  "updated_at": "2026-12-25T09:58:45Z",
   "district": "인천 연수구갑",
   "election_date": "2026-06-03",
   "candidates": [
@@ -42,14 +42,14 @@
   "keywords": [
     {
       "k": "이재명",
-      "n": 5
-    },
-    {
-      "k": "청학역",
-      "n": 3
+      "n": 4
     },
     {
       "k": "전대",
+      "n": 4
+    },
+    {
+      "k": "청학역",
       "n": 3
     },
     {
@@ -61,23 +61,26 @@
       "n": 1
     },
     {
-      "k": "박찬대",
-      "n": 1
-    },
-    {
       "k": "전당대회",
       "n": 1
     }
   ],
   "sentiment": {
-    "positive": 25,
+    "positive": 24,
     "negative": 2,
-    "neutral": 53,
-    "positive_pct": 31.2,
+    "neutral": 54,
+    "positive_pct": 30.0,
     "negative_pct": 2.5,
-    "neutral_pct": 66.2
+    "neutral_pct": 67.5
   },
   "articles": [
+    {
+      "title": "송영길, 행안부 특교세 44억 확보",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmeWpOYVdzdmMwNHV2V0haWEhURkQtNlhiU0c0Wkd5QXNrcEJOeDlXV0F5MlphSVVwczJxdzhwRGw4WkRmTS1mTmZYMFY3TDVzaUljVWlYUjl6c2k0eG1FR0dWdlZSUUE?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 01:04:49 GMT",
+      "source": "인천자치신문",
+      "query": "송영길 연수갑"
+    },
     {
       "title": "송영길 의원 공약, 청학~옥련 전선 지중화사업 승인",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Ld1RRNEdDWE9xSzdUeml1UnNQR19fcTI3N0xLRmVySDQwYTZ6dGJObGZqdXMycDdvRm9XenhielZ1NmJjeHFITHBmTTM1ZkdzcUllYUtBY0NpQ3VvZ3ZuWkhGQ01DU0FrTlBlS3BRNHE?oc=5",
@@ -96,7 +99,7 @@
       "title": "송영길 국회의원, 연수갑 하반기 특별교부세 44억 확보",
       "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjejAxLWx5UDNwaDVfNmRXUmxScjBaZFgwS28yMS1jT24zOS1MUTB2bUZwMVQyaGp6ZDhBU2hvRkNBR1NxcEU4a2w3MS1Fdi1GbUVFTDBnSEJtbVNyNE9vMklXbHNlNlpCVFpmYmNB?oc=5",
       "pubDate": "Sun, 20 Dec 2026 04:12:38 GMT",
-      "source": "국제뉴스",
+      "source": "gukjenews.com",
       "query": "송영길 연수갑"
     },
     {
@@ -226,17 +229,17 @@
       "query": "송영길 연수갑"
     },
     {
-      "title": "이재호 연수구청장, 송영길 의원 사과 촉구...“부영 부지 토양정화 먼저”",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12ckxnU3pKTEtRYmc2TEsyUTI0dmsyMlBjNC1pTjZ4OWdheVZOZTVpX1NQeWp0T0RPQkRIdDZLVGNkRGItR0tXQkVPdzhaejcyMXNBa25SVWgtRjNIS0E4VUFpWVhvUlc0SGhV?oc=5",
-      "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT",
-      "source": "미디어인천신문",
-      "query": "송영길 연수갑"
-    },
-    {
       "title": "송영길 “PX 물품 되팔이 안돼...부정유통방지법 대표 발의”",
       "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ScnpoS1pxS2VLak1aVTAzSTkzaGhsUVg4UGtxTzVWOXpPWW13eC1QRHBYWkxjNzRXSFJqV2doRjJoNUNwbmVreUlpMVpqa2Z5YUpvQWdrTQ?oc=5",
       "pubDate": "Thu, 10 Dec 2026 06:56:54 GMT",
       "source": "헤럴드경제",
+      "query": "송영길 연수갑"
+    },
+    {
+      "title": "이재호 연수구청장, 송영길 의원 사과 촉구...“부영 부지 토양정화 먼저”",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12ckxnU3pKTEtRYmc2TEsyUTI0dmsyMlBjNC1pTjZ4OWdheVZOZTVpX1NQeWp0T0RPQkRIdDZLVGNkRGItR0tXQkVPdzhaejcyMXNBa25SVWgtRjNIS0E4VUFpWVhvUlc0SGhV?oc=5",
+      "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT",
+      "source": "미디어인천신문",
       "query": "송영길 연수갑"
     },
     {
@@ -275,17 +278,10 @@
       "query": "송영길 연수갑"
     },
     {
-      "title": "송영길 의원 “AI 반도체 이후 승부처는 바이오”",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxM2IxRHlDVVJXTHNXWjQ0ZThGY3JsN0x3TmJ0cFNma2R0UTVkb3Q0SjdoOTFpaGdKUTAwd1ZtYWd5U1U2a05kdEE4Wi1zMkZCRElJanhZekNGUlphVmM4aHpDWjNpRUFXd1ZTT2tMbGk?oc=5",
-      "pubDate": "Thu, 09 Jul 2026 07:00:00 GMT",
-      "source": "인천일보",
-      "query": "송영길 연수갑"
-    },
-    {
-      "title": "송영길, 홍준표와 오찬 뒤 ‘신천지 경선 개입설’ 공개…민주 전대 쟁점 부상",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBuUGRuVUIzbnpIbURZRUpsQTNNOUFWZm1TTDJHc01KMTVwZTVMZnpZNU9iYTZja3FCOU5TQWdjQk1QUDZvaGFyOXNvUl9oOUIxR3cwWVlGX2xEZHBxU3pTV0tGbVhiU0dvLWRTU1BYdkk?oc=5",
-      "pubDate": "Wed, 22 Jul 2026 07:00:00 GMT",
-      "source": "인천일보",
+      "title": "송영길 \"전대 낙선했지만 얻은 게 더 많아…이제 지역구 집중\"",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53V3NOTVdOcXBSSXExRjdEbEhsWmNMRWdDSi1tUXpGREM4bVU3VzBFQUZEVzR1akpVeVJEUzhwUC02VUF4bC1DUzZUYURtWlVSbGJqOQ?oc=5",
+      "pubDate": "Mon, 31 Aug 2026 07:00:00 GMT",
+      "source": "뉴스1",
       "query": "송영길 연수갑"
     }
   ]
