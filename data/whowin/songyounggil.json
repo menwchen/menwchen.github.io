@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T00:58:06Z",
+  "updated_at": "2026-12-26T09:30:50Z",
   "district": "인천 연수구갑",
   "election_date": "2026-06-03",
   "candidates": [
@@ -66,12 +66,12 @@
     }
   ],
   "sentiment": {
-    "positive": 24,
+    "positive": 23,
     "negative": 2,
-    "neutral": 54,
-    "positive_pct": 30.0,
+    "neutral": 55,
+    "positive_pct": 28.7,
     "negative_pct": 2.5,
-    "neutral_pct": 67.5
+    "neutral_pct": 68.8
   },
   "articles": [
     {
@@ -138,13 +138,6 @@
       "query": "송영길 연수갑"
     },
     {
-      "title": "송영길 의원 ‘800조 반도체 메가 프로젝트’ 초청 특강",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FQUppcXRQZWFhY19GbmpSU3U0SlpwMGhlalMwbHJkQ194RDQxdHFfYUQ2YUFsQWdrcEcxS0tSOGZ1eGFiUXZFNTVzZVlqb0o4aVpSYk9n?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 08:36:06 GMT",
-      "source": "헤럴드경제",
-      "query": "송영길 연수갑"
-    },
-    {
       "title": "이재호 인천 연수구청장, 송영길 의원에 공개 사과 요구…송도 테마파크 개발 갈등 확산",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54aUtVT1dJNTIyRFh0aG1LMUdwQjZQWmRCY2FpaWllb0Q4X0RZWEZDbS1YQjZSZ08zTHhsTUFpNzNCUkdHOHhaRVc2SGM0Z20xS3JvVzc2ZXZBQmc?oc=5",
       "pubDate": "Fri, 27 Nov 2026 08:00:00 GMT",
@@ -159,9 +152,16 @@
       "query": "송영길 연수갑"
     },
     {
-      "title": "이재호 연수구청장, 송영길 ‘부영 부지 이주대책’ 제안 비판…“주민 건강권 외면”",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NUkpsOThtY3VuM2VvNWtZMUhmSjJGMEZ5N3dUQ2xXS0hHVFJoTjJiYjltdm9UY1h6UmJBTzFxMGhBQ1BQVHJ1elJKSTZvOEduQ2NtamlaTkk1Yjg?oc=5",
-      "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT",
+      "title": "송영길 의원 ‘800조 반도체 메가 프로젝트’ 초청 특강",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FQUppcXRQZWFhY19GbmpSU3U0SlpwMGhlalMwbHJkQ194RDQxdHFfYUQ2YUFsQWdrcEcxS0tSOGZ1eGFiUXZFNTVzZVlqb0o4aVpSYk9n?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 08:36:06 GMT",
+      "source": "헤럴드경제",
+      "query": "송영길 연수갑"
+    },
+    {
+      "title": "송영길 “청학역 중투심 통과, 2031년 본선과 동시 개통 총력”",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ocHB6SFBqTnBSclRDRjdkZW1STnhsYURINFhDTUZPSUJuWGlOci1wNHQ2bFZJdHFsRndITWdpRTFndmhQX0U0cm8xNDdCX20yOXRTTGV4b1lGTFE?oc=5",
+      "pubDate": "Thu, 15 Oct 2026 07:00:00 GMT",
       "source": "경기일보",
       "query": "송영길 연수갑"
     },
@@ -180,17 +180,17 @@
       "query": "송영길 연수갑"
     },
     {
+      "title": "이재호 연수구청장, 송영길 ‘부영 부지 이주대책’ 제안 비판…“주민 건강권 외면”",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NUkpsOThtY3VuM2VvNWtZMUhmSjJGMEZ5N3dUQ2xXS0hHVFJoTjJiYjltdm9UY1h6UmJBTzFxMGhBQ1BQVHJ1elJKSTZvOEduQ2NtamlaTkk1Yjg?oc=5",
+      "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT",
+      "source": "경기일보",
+      "query": "송영길 연수갑"
+    },
+    {
       "title": "이재호-송영길 송도테마파크 땅 개발 공방",
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KNE80dEoyZFpBeGVFVDM0cnpyUzRDTW9oZExXdDI3d0tsYUFJMFU5LVVQa2ZSdEpBaEZ5MFhuaWc5WkZGaUt1VWVUWkdCejQxZldmS0dEUXVEUlRqVnFqczZPS1BDc1huUmNONktoTQ?oc=5",
       "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT",
       "source": "기호일보",
-      "query": "송영길 연수갑"
-    },
-    {
-      "title": "송영길 “청학역 중투심 통과, 2031년 본선과 동시 개통 총력”",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ocHB6SFBqTnBSclRDRjdkZW1STnhsYURINFhDTUZPSUJuWGlOci1wNHQ2bFZJdHFsRndITWdpRTFndmhQX0U0cm8xNDdCX20yOXRTTGV4b1lGTFE?oc=5",
-      "pubDate": "Thu, 15 Oct 2026 07:00:00 GMT",
-      "source": "경기일보",
       "query": "송영길 연수갑"
     },
     {
@@ -208,10 +208,10 @@
       "query": "송영길 연수갑"
     },
     {
-      "title": "송영길 \"바보같은\"VS이재호 \"구민 모독\", 부영 땅 놓고 비난 공방",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNWU5QWxKRkc2a3NENTYwNm9VRHB2T1BfamYtOXNaa3Q4RGNvSmE5Tk1DbEZnS2hqSmFRVEFQbmQ3WnhhS3ZFZjRvWmdnVEtWUnB3OWFqTDIzWDI0Q242ei1udjl0cDI1aGl4UUJtWkZMTEdUOU1tUmZHNTVoOFdqRQ?oc=5",
-      "pubDate": "Fri, 27 Nov 2026 08:00:00 GMT",
-      "source": "이데일리",
+      "title": "송영길 옥중 창당 ‘소나무당’ 공식 해산",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43dUlzeXlfQnJJTUpna3B1UE0taGZrOXFXS0pXOHVvak40Zm0zVnZkcjEzMDB0a3NwMHVwWml6bzQtZHNpMHRIZ1VUZVlTUWd0eHk1Q2doNmNCbktQWTdDSFlyeDZmcjdkS29hQTAtemQ?oc=5",
+      "pubDate": "Fri, 04 Sep 2026 07:00:00 GMT",
+      "source": "인천투데이",
       "query": "송영길 연수갑"
     },
     {
@@ -219,6 +219,13 @@
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85cmUtemc1b1pMbVIyck5sZmU5MXdkdnE3eGcyWHpNUDhpY3A0UWFUU0dmVllUeVZYRUFDeUxpemVXam1TdFR3SjhQY1YxQlplb2lVVkpzMEt1Zktha0lYeTFvSkhoWjQzMFh4VDhublY?oc=5",
       "pubDate": "Fri, 28 Aug 2026 07:00:00 GMT",
       "source": "인천일보",
+      "query": "송영길 연수갑"
+    },
+    {
+      "title": "송영길 \"바보같은\"VS이재호 \"구민 모독\", 부영 땅 놓고 비난 공방",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNWU5QWxKRkc2a3NENTYwNm9VRHB2T1BfamYtOXNaa3Q4RGNvSmE5Tk1DbEZnS2hqSmFRVEFQbmQ3WnhhS3ZFZjRvWmdnVEtWUnB3OWFqTDIzWDI0Q242ei1udjl0cDI1aGl4UUJtWkZMTEdUOU1tUmZHNTVoOFdqRQ?oc=5",
+      "pubDate": "Fri, 27 Nov 2026 08:00:00 GMT",
+      "source": "이데일리",
       "query": "송영길 연수갑"
     },
     {
@@ -250,17 +257,17 @@
       "query": "송영길 연수갑"
     },
     {
-      "title": "이재호 연수구청장, 송영길 의원 사과 촉구...“부영 부지 토양정화 먼저”",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12ckxnU3pKTEtRYmc2TEsyUTI0dmsyMlBjNC1pTjZ4OWdheVZOZTVpX1NQeWp0T0RPQkRIdDZLVGNkRGItR0tXQkVPdzhaejcyMXNBa25SVWgtRjNIS0E4VUFpWVhvUlc0SGhV?oc=5",
-      "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT",
-      "source": "미디어인천신문",
-      "query": "송영길 연수갑"
-    },
-    {
       "title": "[송영길 ⑤] 떠났던 국회로 돌아오다…구속·재판·무죄, 그리고 6선",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Ya2pnNHkxNllRS3VPaWF3VDJ6Zjg3UXplVE14bndyckJkZ3NFUmZZMHI3Q0dqVTRfMmdBUzFySDJUUmdnQTVFSlF4WmVEdFdYMmlldFdzZlU4R0hDNkZNck8waVRRYm5M?oc=5",
       "pubDate": "Mon, 19 Oct 2026 07:00:00 GMT",
       "source": "시사프리즘",
+      "query": "송영길 연수갑"
+    },
+    {
+      "title": "이재호 연수구청장, 송영길 의원 사과 촉구...“부영 부지 토양정화 먼저”",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12ckxnU3pKTEtRYmc2TEsyUTI0dmsyMlBjNC1pTjZ4OWdheVZOZTVpX1NQeWp0T0RPQkRIdDZLVGNkRGItR0tXQkVPdzhaejcyMXNBa25SVWgtRjNIS0E4VUFpWVhvUlc0SGhV?oc=5",
+      "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT",
+      "source": "미디어인천신문",
       "query": "송영길 연수갑"
     },
     {
@@ -275,13 +282,6 @@
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PRFQyV1VMOVNtUGYyM2lLSklhdGxZZmF6MFFnanpFQTVVeDUzZmlCdGpTUmVHM0VCX2ktd09JUW91SmNQVk1iQXVzNmNUcWxDNzhMQ3hseFhWLWprMm9jWTEtQVRqYzJhUGlCZFA2dnA?oc=5",
       "pubDate": "Thu, 23 Jul 2026 07:00:00 GMT",
       "source": "인천일보",
-      "query": "송영길 연수갑"
-    },
-    {
-      "title": "송영길 \"전대 낙선했지만 얻은 게 더 많아…이제 지역구 집중\"",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53V3NOTVdOcXBSSXExRjdEbEhsWmNMRWdDSi1tUXpGREM4bVU3VzBFQUZEVzR1akpVeVJEUzhwUC02VUF4bC1DUzZUYURtWlVSbGJqOQ?oc=5",
-      "pubDate": "Mon, 31 Aug 2026 07:00:00 GMT",
-      "source": "뉴스1",
       "query": "송영길 연수갑"
     }
   ]
